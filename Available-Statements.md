@@ -175,3 +175,11 @@
   
   class MyClass : ParentClass of Interface, Animal {}
   ```
+- `try-catch`
+  ```
+  try {
+    var i = x;
+  } catch e {
+    echo("exception:", e);
+  }
+  ```
