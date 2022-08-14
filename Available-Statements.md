@@ -26,6 +26,7 @@
       ]
     ]
     var second_element = arr[1]
+    arr[5] = 6;  # assign a new element
     ```
 - `if-elif-else`
   ```
