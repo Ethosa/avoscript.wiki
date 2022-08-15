@@ -2,6 +2,8 @@
   - `string`
     ```
     var s = "My " + "string"
+    var s1 = "s = $s"
+    var s2 = "3 + 5 * 3 = ${3 + 5 * 3}"
     ```
   - `integer`
     ```
