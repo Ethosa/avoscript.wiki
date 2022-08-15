@@ -93,6 +93,7 @@
   ```
   import MODULE_NAME
   import math
+  import module1, module2, module3
   from module import MyObj, MyObj2
   
   var x = MyObj();
@@ -141,6 +142,13 @@
     echo(a, "lambda is cool");
   }
   a(5);
+
+  func f(c){
+    c();
+  }
+  f(){
+    echo("it's lambda")
+  }
   ```
 - `class`
   ```
