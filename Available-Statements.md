@@ -146,7 +146,7 @@
   func f(c){
     c();
   }
-  f(){
+  f() => {
     echo("it's lambda")
   }
   ```
