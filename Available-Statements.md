@@ -29,6 +29,10 @@
     ]
     var second_element = arr[1]
     arr[5] = 6;  # assign a new element
+    var generated_arr = [i+5 for i in range(5) if i % 2 == 0]
+    echo(generated_arr)
+    generated_arr = [i/10 for i in range(1, 5)]
+    echo(generated_arr)
     ```
 - `if-elif-else`
   ```
