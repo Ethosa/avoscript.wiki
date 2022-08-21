@@ -150,7 +150,7 @@
   func f(c){
     c();
   }
-  f() => {
+  f() with {
     echo("it's lambda")
   }
   ```
