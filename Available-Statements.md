@@ -198,3 +198,14 @@
     echo("exception:", e);
   }
   ```
+- `enums`
+  ```
+  enum Week {
+    MONDAY, TUESDAY, WEDNESDAY,
+    THURSDAY = "thursday", FRIDAY,
+    SATURDAY, SUNDAY
+  }
+  
+  echo(Week::MONDAY, Week::SUNDAY)
+  echo(Week::THURSDAY)
+  ```
